@@ -10,3 +10,4 @@ powered by [CTAT](http://ctat.pact.cs.cmu.edu/).
 * https://github.com/edx/xblock-sdk
 * http://edx.readthedocs.org/projects/open-edx-building-and-running-a-course/en/latest/index.html
 * https://groups.google.com/forum/#!topic/edx-code/MXWBNkE6gjU
+* https://github.com/edx/configuration/wiki/edX-Developer-Stack#installing-the-edx-developer-stack
